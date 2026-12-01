@@ -89,9 +89,10 @@ class Usuario(AbstractBaseUser, PermissionsMixin):
         blank=True,
         default=None,
     )
+    
     motivo_rechazo_asociacion = models.TextField(
-    null=True,
-    blank=True,
+        null=True,
+        blank=True,
     )
 
     confirmado_por_usuario = models.ForeignKey(
